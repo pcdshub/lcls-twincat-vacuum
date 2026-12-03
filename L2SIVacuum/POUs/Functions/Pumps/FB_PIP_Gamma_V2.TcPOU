@@ -100,7 +100,7 @@ END_IF
 q_IG.rPRESS := rPRESS;
 stPump.rPRESS := rPRESS;
 
-IF stPump.eState := pumpRUNNING THEN
+IF stPump.eState = pumpRUNNING THEN
     q_IG.xPRESS_OK := TRUE;
 ELSE
     q_IG.xPRESS_OK := FALSE;
