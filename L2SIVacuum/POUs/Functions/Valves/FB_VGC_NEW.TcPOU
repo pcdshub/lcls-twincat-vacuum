@@ -91,7 +91,7 @@ VAR
     {attribute 'pytmc' := '
     pv: OVRD_DURATION
     io: io
-    field: EGU hr
+    field: EGU HOUR;
     '}
     nOvrdDurationHour : REAL := 0.5;
     OvrdHrFix : REAL;
